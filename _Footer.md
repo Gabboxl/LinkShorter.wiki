@@ -1,0 +1,1 @@
+Copyright (C) 2018 [Gabboxl](https://t.me/Gabbo_xl)
