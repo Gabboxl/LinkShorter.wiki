@@ -4,9 +4,9 @@ The LinkShorter class is very simple to use:
 
 here's an example:
 
-`require "class-linkshorter.php";`
+`require "class-linkshorter.php";
 
-`$r = new LinkShorter($service, $link);`
+$r = new LinkShorter($service, $link);`
 
 replace `$service` variable with the name of the service (ex. adfly, adfocus, googl...) and the `$link` variable with the long url wich you want to short.
 
