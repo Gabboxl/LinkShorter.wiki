@@ -1,4 +1,4 @@
-**Welcome to the _LinkShorter _wiki!**
+**Welcome to the LinkShorter wiki!**
 
 The LinkShorter class is very simple to use:
 
