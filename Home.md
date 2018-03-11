@@ -12,7 +12,7 @@ replace `$service` variable with the name of the service (ex. adfly, adfocus, go
 
 To get the shorten link, use the `getLink` function: `$r->getLink();`
 
-There is a workin example in `example.php`.
+There is a full working example in `example.php`.
 
 
 
