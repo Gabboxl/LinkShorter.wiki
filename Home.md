@@ -14,7 +14,7 @@ To get the shorten link, use the `getLink` function: `$r->getLink();`
 
 There is a full working example in `example.php`.
 
-
+You can find also a **method-specific documentation** (for adfly methon, adfocus etc..) on the left
 
 
 This class and wiki **are still in developement**, so you can find bugs or other issues.
