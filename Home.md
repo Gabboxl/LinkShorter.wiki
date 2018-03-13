@@ -8,7 +8,7 @@ here's an example:
 
 `$r = new LinkShorter($service, $link);`
 
-replace `$service` variable with the name of the service (ex. adfly, adfocus, googl...) and the `$link` variable with the long url wich you want to short.
+replace `$service` variable with the name of the service (ex. adfly, adfocus, googl...) and the `$link` variable with the long url which you want to short.
 
 To get the shorten link, use the `getLink` function: `$r->getLink();`
 
