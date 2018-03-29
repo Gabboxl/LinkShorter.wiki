@@ -12,6 +12,8 @@ replace `$service` variable with the name of the service (ex. adfly, adfocus, go
 
 To get the shorten link, use the `getLink` function: `$r->getLink();`
 
+**You can also get errors with the ** `getError` **function.** (Please visit the relative section)
+
 There is a full working example in `example.php`.
 
 You can find also a `method-specific documentation` (for adfly method, adfocus etc..) on the left in the "Pages" list.
