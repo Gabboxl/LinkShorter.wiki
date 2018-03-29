@@ -1,6 +1,6 @@
 **Welcome to the LinkShorter wiki!**
 
-The LinkShorter class is very simple to use:
+The LinkShorter class is very simple to use and you can log-in with your own credentials con all the services (adfly, goo.gl etc..)!
 
 here's an example:
 
