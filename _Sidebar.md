@@ -1,1 +1,1 @@
-Contact me on Telegram ([@Gabbo_xl](https://t.me/gabbo_xl)) or via mail (gabboxl@virgilio.it)! Happy to ask any questions!
+Contact me on Telegram ([@Gabbo_xl](https://t.me/gabbo_xl)) or via mail (gabboxl0@gmail.com)! Happy to ask any questions!
